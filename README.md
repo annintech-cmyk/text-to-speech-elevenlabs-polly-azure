@@ -1,3 +1,5 @@
+<img src="docs/images/logo.png" alt="TTS Compare logo" width="96" align="right">
+
 # 🔊 TTS Playground: ElevenLabs vs Amazon Polly vs Azure Speech
 
 ![Python](https://img.shields.io/badge/Python-3.10%E2%80%933.13-3776AB?style=flat-square&logo=python&logoColor=white)
